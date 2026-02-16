@@ -11,7 +11,6 @@ In addition, input characteristics that compel LVLMs to rely more heavily on suc
 
 
 In this paper, we propose HOGWARTS, a training-free de-hallucination method that alleviates the impact of input characteristics that amplify statistical bias.
-% The main idea of the proposed method is motivated by the observation that higher inter-class semantic similarity within input exacerbates LVLMs' statistical bias.
 Extensive experiments demonstrate that HOGWARTS substantially reduces OH across multiple benchmarks, achieving up to 40.1\% reduction in OH.
 
 # Datasets
