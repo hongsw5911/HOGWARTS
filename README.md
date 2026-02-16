@@ -15,8 +15,6 @@ Extensive experiments demonstrate that HOGWARTS substantially reduces OH across 
 
 # Datasets
 
-We use the following datasets to evaluate SOCD.
-
 | Dataset | Type | Source |
 |--------|------|--------|
 | **MSCOCO** | Real-world | <https://cocodataset.org/#home> |
