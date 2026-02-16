@@ -1,4 +1,4 @@
-# SOCD
+# HOGWARTS
 This repository is the official implementation of “HOGWARTS: Mitigating Object Hallucination in Large Vision-Language Models via Reducing Inter-Class Semantic Similarity”
 
 # Abstract
