@@ -2,6 +2,10 @@
 
 This repository is the implementation of **HOGWARTS: Mitigating Object Hallucination in Large Vision-Language Models via Reducing Inter-Class Semantic Similarity**.
 
+<p align="center">
+  <img width="100%" src="./overview.png" alt="HOGWARTS Overview">
+</p>
+
 ## Abstract📌
 How can we mitigate Large Vision-Language Models (LVLMs)' mention of object classes absent from a given image?
 LVLMs demonstrate exceptional performance in vision--language understanding.
